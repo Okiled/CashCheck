@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CashCheck</string>
+    <string name="app_tagline">Cek dulu cashflow-mu, baru invest!</string>
+
+    <!-- Screen Titles -->
+    <string name="title_input_cashflow">Input Cashflow</string>
+    <string name="title_select_asset">Pilih Aset</string>
+    <string name="title_result">Hasil Analisis</string>
+
+    <!-- Input Cashflow Screen -->
+    <string name="label_income">Pendapatan Bulanan</string>
+    <string name="label_expenses">Pengeluaran Wajib</string>
+    <string name="label_debt">Cicilan/Utang Bulanan</string>
+    <string name="label_emergency_fund">Dana Darurat Tersedia</string>
+    <string name="hint_amount">Masukkan jumlah (Rp)</string>
+    <string name="hint_income">Contoh: 5000000</string>
+    <string name="hint_expenses">Sewa, makan, transport, dll</string>
+    <string name="hint_debt">Cicilan motor, KPR, kartu kredit</string>
+    <string name="hint_emergency_fund">Dana darurat yang sudah dimiliki</string>
+    <string name="btn_next">Lanjut Pilih Aset</string>
+    <string name="btn_calculate">Hitung Kelayakan</string>
+
+    <!-- Select Asset Screen -->
+    <string name="tab_crypto">Crypto</string>
+    <string name="label_asset_amount">Jumlah yang mau dibeli</string>
+    <string name="hint_crypto_amount">Contoh: 0.001 BTC</string>
+    <string name="label_current_price">Harga saat ini</string>
+    <string name="label_total_cost">Total biaya</string>
+    <string name="btn_analyze">Analisis Investasi</string>
+    <string name="loading_crypto">Mengambil data crypto...</string>
+
+    <!-- Result Screen -->
+    <string name="verdict_safe">AMAN INVEST</string>
+    <string name="verdict_caution">HATI-HATI</string>
+    <string name="verdict_danger">JANGAN DULU</string>
+
+    <string name="label_cashflow_summary">Ringkasan Cashflow</string>
+    <string name="label_monthly_income">Pendapatan</string>
+    <string name="label_monthly_expenses">Pengeluaran</string>
+    <string name="label_monthly_debt">Cicilan</string>
+    <string name="label_free_cashflow">Sisa Cashflow</string>
+    <string name="label_emergency_fund_status">Status Dana Darurat</string>
+    <string name="label_emergency_fund_ideal">Dana Darurat Ideal (3 bulan)</string>
+    <string name="label_emergency_fund_current">Dana Darurat Sekarang</string>
+    <string name="label_investment_analysis">Analisis Investasi</string>
+    <string name="label_investment_cost">Biaya Investasi</string>
+    <string name="label_invest_ratio">Rasio Investasi</string>
+    <string name="label_max_safe_invest">Investasi Aman Maksimal</string>
+    <string name="label_recommendation">Saran</string>
+
+    <string name="label_current_balance">Uang Saat Ini</string>
+    <string name="label_monthly_free_cashflow">Sisa Cashflow Bulan Ini</string>
+
+    <!-- Verdict Messages -->
+    <string name="msg_safe">Mantap! Kamu dalam kondisi finansial yang baik untuk berinvestasi. Dana darurat sudah aman dan rasio investasi wajar.</string>
+    <string name="msg_caution">Hati-hati! Pertimbangkan untuk mengurangi jumlah investasi atau perkuat dana darurat dulu.</string>
+    <string name="msg_danger">Sebaiknya tunda dulu investasinya. Fokus penuhi kebutuhan pokok dan bangun dana darurat 3 bulan pengeluaran.</string>
+
+    <!-- Error Messages -->
+    <string name="error_empty_field">Semua field harus diisi</string>
+    <string name="error_invalid_amount">Masukkan angka yang valid</string>
+    <string name="error_network">Gagal mengambil data. Cek koneksi internet.</string>
+    <string name="error_api">Gagal memuat data harga. Menggunakan data cadangan.</string>
+    <string name="error_select_asset">Pilih aset dan masukkan jumlah yang mau dibeli</string>
+
+    <!-- Currency Format -->
+    <string name="currency_format">Rp %s</string>
+    <string name="percentage_format">%s%%</string>
+
+    <!-- Buttons -->
+    <string name="btn_back">Kembali</string>
+    <string name="btn_start_over">Mulai Ulang</string>
+    <string name="btn_retry">Coba Lagi</string>
+    <string name="btn_save_history">Simpan ke Riwayat</string>
+    <string name="btn_saving">Menyimpan...</string>
+    <string name="btn_saved">Tersimpan</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="close">Tutup</string>
+
+    <!-- Balance -->
+    <string name="btn_set_current_balance">Uang Saat Ini</string>
+    <string name="title_set_current_balance">Set Uang Saat Ini</string>
+    <string name="hint_set_current_balance">Masukkan jumlah (Rp)</string>
+    <string name="msg_balance_saved">Uang saat ini tersimpan</string>
+
+    <!-- Add Transaction Bottom Sheet -->
+    <string name="add_transaction_title">Tambah Transaksi</string>
+    <string name="label_transaction_type">Jenis Transaksi</string>
+    <string name="type_income">Pemasukan</string>
+    <string name="type_expense">Pengeluaran</string>
+    <string name="label_category">Kategori</string>
+    <string name="label_description">Deskripsi (opsional)</string>
+    <string name="label_amount">Jumlah</string>
+    <string name="error_amount_required">Jumlah harus diisi</string>
+    <string name="error_amount_zero">Jumlah harus lebih dari 0</string>
+    <string name="error_amount_max">Maksimal Rp 999 Miliar</string>
+    <string name="error_category_required">Pilih kategori</string>
+    <string name="success_transaction_saved">Transaksi tersimpan</string>
+    <string name="error_save_failed">Gagal menyimpan</string>
+
+    <!-- History Screen -->
+    <string name="title_history">Riwayat Analisis</string>
+    <string name="empty_history_title">Belum Ada Riwayat</string>
+    <string name="empty_history_desc">Analisis investasi yang kamu simpan akan muncul di sini.</string>
+    <string name="error_load_history">Gagal memuat riwayat</string>
+
+    <!-- Crypto Names -->
+    <string name="crypto_bitcoin">Bitcoin</string>
+    <string name="crypto_ethereum">Ethereum</string>
+    <string name="crypto_bnb">BNB</string>
+    <string name="crypto_solana">Solana</string>
+    <string name="crypto_xrp">XRP</string>
+    <string name="crypto_cardano">Cardano</string>
+    <string name="crypto_dogecoin">Dogecoin</string>
+    <string name="crypto_polkadot">Polkadot</string>
+
+    <!-- Accessibility -->
+    <string name="verdict_icon">Status Kelayakan</string>
+    <string name="go_to_invest">Mulai Investasi</string>
+    <string name="refresh">Muat ulang</string>
+    <string name="selected">Dipilih</string>
+</resources>

@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+**/build/
+
+# Local configuration
+local.properties
+
+# Android Studio / IntelliJ
+*.iml
+.idea/
+
+# Keystore files
+*.jks
+*.keystore
+
+# Android artifacts
+captures/
+*.apk
+*.aab
+*.hprof
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local generated artifacts from this workspace
+CashCheck_screenshots_*/
+CashCheck_screenshots_*.zip
+cashcheck_*.png
+cashcheck_*.txt

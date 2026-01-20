@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ==================== BRAND COLORS ==================== -->
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="primary_container">#E3F2FD</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_primary_container">#0D47A1</color>
+
+    <color name="secondary">#00897B</color>
+    <color name="secondary_dark">#00695C</color>
+    <color name="secondary_container">#E0F2F1</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <color name="tertiary">#7C4DFF</color>
+    <color name="tertiary_container">#EDE7F6</color>
+
+    <color name="accent">#FF6D00</color>
+
+    <!-- ==================== SEMANTIC COLORS ==================== -->
+    <color name="success">#2E7D32</color>
+    <color name="success_light">#E8F5E9</color>
+    <color name="on_success">#FFFFFF</color>
+
+    <color name="warning">#F57C00</color>
+    <color name="warning_light">#FFF3E0</color>
+    <color name="on_warning">#FFFFFF</color>
+
+    <color name="danger">#C62828</color>
+    <color name="danger_light">#FFEBEE</color>
+    <color name="on_danger">#FFFFFF</color>
+
+    <color name="info">#0277BD</color>
+    <color name="info_light">#E1F5FE</color>
+
+    <!-- ==================== SURFACE & BACKGROUND ==================== -->
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F5F5F5</color>
+    <color name="surface_elevated">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- ==================== TEXT COLORS ==================== -->
+    <color name="text_primary">#1A1A1A</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="text_tertiary">#9AA0A6</color>
+    <color name="text_hint">#9E9E9E</color>
+    <color name="text_disabled">#BDBDBD</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <!-- ==================== DIVIDER & OUTLINE ==================== -->
+    <color name="divider">#E0E0E0</color>
+    <color name="outline">#DADCE0</color>
+    <color name="outline_variant">#E8EAED</color>
+
+    <!-- ==================== VERDICT COLORS (INVESTMENT) ==================== -->
+    <color name="verdict_safe">#2E7D32</color>
+    <color name="verdict_safe_light">#E8F5E9</color>
+    <color name="verdict_caution">#F57C00</color>
+    <color name="verdict_caution_light">#FFF3E0</color>
+    <color name="verdict_danger">#C62828</color>
+    <color name="verdict_danger_light">#FFEBEE</color>
+
+    <!-- ==================== INCOME/EXPENSE ==================== -->
+    <color name="income">#2E7D32</color>
+    <color name="income_light">#E8F5E9</color>
+    <color name="expense">#C62828</color>
+    <color name="expense_light">#FFEBEE</color>
+
+    <!-- ==================== CRYPTO COLORS ==================== -->
+    <color name="bitcoin">#F7931A</color>
+    <color name="ethereum">#627EEA</color>
+    <color name="price_up">#2E7D32</color>
+    <color name="price_down">#C62828</color>
+
+    <!-- ==================== SPLASH ==================== -->
+    <color name="splash_background">#1565C0</color>
+
+    <!-- ==================== LEGACY (COMPATIBILITY) ==================== -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
